@@ -59,7 +59,7 @@
     "@storybook/icons": "1.2.12",
     "@tetarchus/utils": "0.1.11",
     "ohash": "1.1.4",
-    "semver": "7.6.3"
+    "semver": "7.8.6"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "3.2.2",
